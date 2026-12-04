@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Striker City — Arcade Football</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="hud">
+    <div class="scoreboard"><div class="team home"><span class="crest">SC</span><b>STRIKER CITY</b><strong id="homeScore">0</strong></div><div class="clock"><span id="clock">00:00</span><small>FRIENDLY</small></div><div class="team away"><strong id="awayScore">0</strong><b>UNITED FC</b><span class="crest red">UF</span></div></div>
+    <div id="radar"><canvas id="mini" width="160" height="100"></canvas></div>
+    <div id="commentary">KICK OFF</div>
+    <div id="playerTag"><span id="playerNum">10</span><b id="playerName">MORA</b><i><em id="stamina"></em></i></div>
+    <div id="controls">
+      <div id="joystick"><div id="stick"></div></div>
+      <div class="actions"><button id="pass"><span>A</span>PASS</button><button id="shoot"><span>B</span>SHOOT</button><button id="switch"><span>C</span>SWITCH</button></div>
+    </div>
+  </div>
+  <section id="menu">
+    <div class="menu-card">
+      <div class="league">CITY CHAMPIONSHIP</div><h1>STRIKER <span>CITY</span></h1><p>ARCADE FOOTBALL</p>
+      <div class="matchup"><div><span class="big-crest">SC</span><b>STRIKER CITY</b></div><i>VS</i><div><span class="big-crest red">UF</span><b>UNITED FC</b></div></div>
+      <button id="play">PLAY MATCH</button><small>WASD / ARROWS MOVE · J PASS · K SHOOT · L SWITCH / TACKLE</small>
+    </div>
+  </section>
+  <section id="result"><div><small>FULL TIME</small><h2 id="resultScore">0 — 0</h2><h1 id="resultTitle">DRAW</h1><button id="again">PLAY AGAIN</button></div></section>
+  <script src="game.js"></script>
+</body></html>
